@@ -1,17 +1,23 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Homeostudy" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <img src="./assets/banner-light.svg" width="100%" alt="Homeostudy">
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css&logoColor=1572B6" alt="CSS3" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=E6EDF3"><img src="https://img.shields.io/badge/JavaScript-EFF2F5?style=flat-square&logo=javascript&logoColor=1F2328" height="22" alt="JavaScript"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=E6EDF3"><img src="https://img.shields.io/badge/Python-EFF2F5?style=flat-square&logo=python&logoColor=1F2328" height="22" alt="Python"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E6EDF3"><img src="https://img.shields.io/badge/HTML5-EFF2F5?style=flat-square&logo=html5&logoColor=1F2328" height="22" alt="HTML5"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css&logoColor=E6EDF3"><img src="https://img.shields.io/badge/CSS3-EFF2F5?style=flat-square&logo=css&logoColor=1F2328" height="22" alt="CSS3"></picture>
 </p>
 
 <p align="center">
   <a href="https://alves-araujo.github.io/homeostudy/">
-    <img src="https://img.shields.io/badge/%E2%86%92_Acessar_o_site-ff3ee0?style=for-the-badge&labelColor=0D1117" alt="Acessar o site" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-site-dark.svg">
+      <img src="./assets/btn-site-light.svg" height="40" alt="Acessar o site">
+    </picture>
   </a>
 </p>
 
@@ -120,7 +126,7 @@ O `montar.py` usa esse texto **só** quando o PDF não tem texto próprio.
 
 ```
 .
-├── assets/banner.svg
+├── assets/banner-*.svg
 ├── build/
 │   ├── extrair.py          texto e figuras dos PDFs
 │   ├── montar.py           monta os dados-*.js
